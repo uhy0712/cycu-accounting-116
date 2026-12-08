@@ -1,91 +1,37 @@
 <!DOCTYPE html>
-<html lang="zh-Hant">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#172b4d">
-<title>中原會計所｜116學年度甄試報到意願監測</title>
+<html lang="zh-Hant"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#172b4d"><title>中原會計所｜116甄試報到意願查詢</title>
 <style>
-:root{--navy:#172b4d;--blue:#315b91;--ink:#243247;--muted:#718096;--line:#e5eaf1;--bg:#f4f7fb;--white:#fff;--amber:#a76612;--amberbg:#fff6e7}
+:root{--navy:#172b4d;--blue:#315b91;--green:#16866b;--ink:#243247;--muted:#718096;--line:#e5eaf1;--bg:#f3f6fa}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Noto Sans TC","Microsoft JhengHei",sans-serif}
-header{background:linear-gradient(125deg,#172b4d,#294d78);color:white;padding:28px 20px 34px}
-.wrap{max-width:880px;margin:auto}.eyebrow{font-size:12px;letter-spacing:1.6px;opacity:.78}.title{font-size:clamp(23px,5vw,32px);font-weight:750;margin:10px 0 7px}.subtitle{font-size:14px;opacity:.84;line-height:1.7}
-main{max-width:880px;margin:-17px auto 40px;padding:0 16px}.notice{background:var(--amberbg);border:1px solid #f0d8ad;border-radius:13px;padding:15px 16px;margin-bottom:16px;color:#694711;font-size:14px;line-height:1.7}
-.notice strong{display:block;margin-bottom:4px;font-size:15px}
-.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}
-.card{background:white;border:1px solid var(--line);border-radius:15px;padding:18px;box-shadow:0 4px 16px rgba(25,48,79,.04)}
-.card-label{font-size:13px;color:var(--muted)}.big{font-size:30px;font-weight:750;color:var(--navy);margin:10px 0 4px}.sub{font-size:12px;color:var(--muted);line-height:1.6}
-.full{grid-column:1/-1}.section-title{font-size:17px;font-weight:750;color:var(--navy);margin:23px 0 11px}
-.status{display:flex;align-items:center;gap:9px;margin-top:10px;font-size:14px}.dot{width:9px;height:9px;border-radius:50%;background:#d39a35;flex:none}
-.progress{height:9px;background:#edf1f6;border-radius:99px;overflow:hidden;margin:12px 0 7px}.bar{height:100%;width:0;background:#315b91}
-.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:17px}
-a.btn,button.btn{border:0;border-radius:10px;padding:12px 16px;font-size:14px;font-weight:700;text-decoration:none;cursor:pointer;display:inline-flex;align-items:center;justify-content:center}
-.primary{background:var(--navy);color:white}.secondary{background:#edf2f8;color:var(--navy)}
-.info-list{padding-left:19px;margin:8px 0 0;line-height:1.9;font-size:14px;color:#4d5c70}
-footer{max-width:880px;margin:0 auto;padding:0 16px 30px;color:var(--muted);font-size:12px;line-height:1.7}
-.timestamp{font-size:12px;color:var(--muted);margin-top:12px}
-@media(max-width:540px){.grid{grid-template-columns:1fr}.full{grid-column:auto}.actions a,.actions button{width:100%}header{padding-top:24px}}
-</style>
-</head>
-<body>
-<header><div class="wrap">
-  <div class="eyebrow">CYCU · ACCOUNTING</div>
-  <div class="title">116 學年度會計研究所</div>
-  <div class="subtitle">碩士班甄試｜正取、備取報到意願監測<br>中原大學・官方資訊入口整合</div>
-</div></header>
+header{background:linear-gradient(125deg,#172b4d,#315b91);color:white;padding:27px 20px 36px}.wrap{max-width:760px;margin:auto}.eyebrow{font-size:11px;letter-spacing:1.7px;opacity:.8}.title{font-size:27px;font-weight:800;margin:9px 0}.subtitle{font-size:13px;line-height:1.7;opacity:.85}
+main{max-width:760px;margin:-18px auto 32px;padding:0 15px}.card{background:white;border:1px solid var(--line);border-radius:16px;padding:18px;margin-bottom:13px;box-shadow:0 4px 16px #19304f0a}
+.topline{display:flex;justify-content:space-between;align-items:center;gap:10px}.pill{font-size:11px;padding:5px 9px;border-radius:30px;background:#eef3f9;color:var(--blue);font-weight:700}.muted{color:var(--muted);font-size:12px;line-height:1.7}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:11px;margin-top:15px}.metric{border-radius:13px;padding:16px;background:#f1f5fa}.metric.green{background:#edf7f3}.metric-label{font-size:12px;color:#627187}.number{font-size:37px;font-weight:800;color:var(--navy);margin:7px 0 0;line-height:1.15}.green .number{color:var(--green)}.unit{font-size:14px;font-weight:600;margin-left:3px}
+h2{font-size:16px;color:var(--navy);margin:0 0 10px}.btn{border:0;border-radius:10px;padding:13px 15px;font-size:14px;font-weight:750;cursor:pointer;text-align:center;display:block;width:100%}.primary{background:var(--navy);color:white}
+.status{font-size:13px;color:var(--muted);margin-top:12px}.notice{border-left:3px solid #d49a39;padding:9px 11px;background:#fff8eb;color:#70501d;border-radius:5px;font-size:12px;line-height:1.7;margin-top:12px}
+.steps{padding-left:20px;margin:0;font-size:13px;line-height:1.9;color:#526176}.code{background:#101c2e;color:#dce8f8;border-radius:9px;padding:11px;font-size:10px;line-height:1.55;overflow-wrap:anywhere;max-height:100px;overflow:auto;margin:10px 0}
+footer{text-align:center;color:#8994a5;font-size:11px;padding:0 18px 25px;line-height:1.7}@media(max-width:430px){.title{font-size:23px}.number{font-size:32px}.card{padding:15px}}
+</style></head><body>
+<header><div class="wrap"><div class="eyebrow">CYCU · ACCOUNTING · 116</div><div class="title">中原會計研究所</div><div class="subtitle">116 學年度碩士班甄試<br>正取／備取就讀意願統計查詢</div></div></header>
 <main>
-  <div class="notice">
-    <strong>目前無法取得全體考生報到意願統計</strong>
-    中原大學官方系統要求考生以個人身分資料登入，並未提供可公開讀取的全體正取／備取同意就讀人數。本頁不會以猜測數字代替官方結果。
-  </div>
-  <div class="grid">
-    <section class="card">
-      <div class="card-label">本系甄試招生名額</div>
-      <div class="big">16 名</div>
-      <div class="sub">一般生｜依 116 學年度碩士班甄試招生簡章</div>
-    </section>
-    <section class="card">
-      <div class="card-label">報到意願統計狀態</div>
-      <div class="big" style="font-size:22px">尚無公開統計</div>
-      <div class="status"><span class="dot"></span><span>需由校方提供彙總資料</span></div>
-    </section>
-    <section class="card full">
-      <div class="card-label">正取／備取報到意願</div>
-      <div class="status"><span class="dot"></span><span>正取：無法公開查得全體同意就讀人數</span></div>
-      <div class="progress"><div class="bar"></div></div>
-      <div class="status"><span class="dot"></span><span>備取：無法公開查得全體同意就讀人數</span></div>
-      <div class="progress"><div class="bar"></div></div>
-      <div class="sub">「尚未取得」不代表未報到，也不代表放棄；此頁不會推算或填入未經證實的人數。</div>
-    </section>
-  </div>
-
-  <div class="section-title">官方查詢入口</div>
-  <section class="card">
-    <div style="font-weight:700;color:var(--navy)">問鼎中原｜116 學年度碩士班入學甄試</div>
-    <div class="sub" style="margin-top:7px">官方系統提供個人就讀意願及報到相關功能，請依頁面指示登入。請勿在非官方網頁輸入身分證字號或出生年月日。</div>
-    <div class="actions">
-      <a class="btn primary" href="https://icare.cycu.edu.tw/modules/attend/?arrival=" target="_blank" rel="noopener">前往官方報到意願系統 ↗</a>
-      <a class="btn secondary" href="https://icare.cycu.edu.tw/news/" target="_blank" rel="noopener">查看招生最新公告 ↗</a>
-      <button class="btn secondary" onclick="location.reload()">重新整理本頁</button>
-    </div>
-  </section>
-
-  <div class="section-title">如何取得真正的全體統計？</div>
-  <section class="card">
-    <ol class="info-list">
-      <li>請招生服務中心確認是否能提供會計學系正取、備取已登錄就讀意願的彙總人數。</li>
-      <li>若校方提供統計數字或去識別化名單，可更新本頁的正取、備取同意就讀人數。</li>
-      <li>若校方只提供個人登入查詢，則無法合法或可靠地自動彙整其他考生資料。</li>
-    </ol>
-    <div class="timestamp">招生服務中心：(03) 265-2014｜icare@cycu.edu.tw</div>
-  </section>
-  <div class="timestamp" id="updated"></div>
-</main>
-<footer>
-  資料來源：中原大學問鼎中原招生資訊網、116 學年度碩士班甄試招生簡章。<br>
-  本頁為個人使用的資訊入口，不是中原大學官方網站；「16 名」為招生名額，不代表正取名額或已報到人數。
-</footer>
+<section class="card"><div class="topline"><strong>最新擷取結果</strong><span class="pill" id="state">尚未載入統計</span></div>
+<div class="grid"><div class="metric"><div class="metric-label">正取生同意就讀</div><div class="number" id="p">—<span class="unit">人</span></div></div>
+<div class="metric green"><div class="metric-label">備取生同意就讀</div><div class="number" id="b">—<span class="unit">人</span></div></div></div>
+<div class="status" id="updated">尚未取得統計資料。請先登入中原系統，再執行下方擷取書籤。</div>
+<div class="notice">數字來自你登入後的中原官方統計頁面，僅擷取會計學系正取及備取同意就讀人數。此頁不會登入中原，也不會保存帳密。</div></section>
+<section class="card"><h2>Android Chrome 擷取書籤</h2><p class="muted">複製程式碼並建立 Chrome 書籤。書籤只會在你手動執行時讀取目前頁面中符合欄位標題的統計表。</p>
+<button class="btn primary" id="copy">複製擷取書籤程式碼</button><div class="code" id="codeview"></div><p class="muted">書籤名稱建議：<b>CYCU統計擷取</b></p></section>
+<section class="card"><h2>安裝與使用方式</h2><ol class="steps">
+<li>在 Chrome 開啟任意網頁，點選星號，先新增一個普通書籤。</li><li>進入 Chrome「書籤」，找到剛新增的書籤，選擇編輯。</li><li>名稱改成「CYCU統計擷取」，網址欄清空後，貼上複製的完整程式碼（包含 <b>javascript:</b>）。</li><li>正常登入中原甄試系統，打開「就讀意願統計」頁面。</li><li>點 Chrome 網址列，輸入「CYCU統計擷取」，在建議清單中點選該書籤執行。</li><li>成功後，瀏覽器會開啟本查詢網頁並顯示最新兩個人數。</li></ol>
+<div class="notice">若 Chrome 不執行書籤、系統表格欄位名稱不同，或頁面有安全限制，請截圖回傳；不要改用帳密或 Cookie 方式。</div></section>
+<section class="card"><h2>資料與更新說明</h2><p class="muted">這是個人查詢工具，非中原大學官方網站。擷取結果會放在網址參數中，方便保存該次結果網址；不會自動寫回 GitHub，也不會跨裝置同步。每次要看最新數字，請重新登入並執行擷取。</p></section>
+</main><footer>資料由使用者在中原大學官方登入頁面主動擷取。請勿分享含有個人登入資訊的畫面或網址。</footer>
 <script>
-document.getElementById('updated').textContent='本頁檢視時間：'+new Date().toLocaleString('zh-TW',{hour12:false});
-</script>
-</body></html>
+const bookmarklet = "javascript:(()=>{try{const rs=[...document.querySelectorAll('tr')],n=s=>(s||'').replace(/\\s/g,'');let hi=rs.findIndex(r=>{const t=n(r.innerText);return t.includes('正取')&&t.includes('同意就讀人數')&&t.includes('備取')&&t.includes('同意就讀人數')});if(hi<0){alert('找不到正取／備取同意就讀人數標題列。請確認目前是就讀意願統計頁面。');return}const hs=[...rs[hi].querySelectorAll('th,td')].map(x=>n(x.innerText)),pi=hs.findIndex(x=>x.includes('正取')&&x.includes('同意就讀人數')),bi=hs.findIndex(x=>x.includes('備取')&&x.includes('同意就讀人數')),row=rs.slice(hi+1).find(r=>n(r.innerText).includes('會計學系'));if(pi<0||bi<0||!row){alert('找不到會計學系統計列或欄位，未擷取資料。');return}const cs=[...row.querySelectorAll('th,td')],num=i=>{const m=(cs[i]?.innerText||'').replace(/,/g,'').match(/\\d+/);return m?Number(m[0]):NaN},p=num(pi),b=num(bi);if(!Number.isFinite(p)||!Number.isFinite(b)){alert('讀取人數失敗，未擷取資料。');return}location.href='https://uhy0712.github.io/cycu-accounting-116/?p='+p+'&b='+b+'&t='+encodeURIComponent(new Date().toLocaleString('zh-TW',{hour12:false}))}catch(e){alert('擷取失敗：'+e.message)}})();";
+document.getElementById('codeview').textContent=bookmarklet;
+document.getElementById('copy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(bookmarklet)}catch(e){const ta=document.createElement('textarea');ta.value=bookmarklet;document.body.appendChild(ta);ta.select();document.execCommand('copy');ta.remove()}document.getElementById('copy').textContent='已複製！'});
+const q=new URLSearchParams(location.search),p=q.get('p'),b=q.get('b'),t=q.get('t');
+if(p!==null&&b!==null&&Number.isInteger(Number(p))&&Number.isInteger(Number(b))){document.getElementById('p').innerHTML=p+'<span class="unit">人</span>';document.getElementById('b').innerHTML=b+'<span class="unit">人</span>';document.getElementById('state').textContent='已載入擷取結果';document.getElementById('updated').textContent='擷取時間：'+(t||'未提供')}
+</script></body></html>
